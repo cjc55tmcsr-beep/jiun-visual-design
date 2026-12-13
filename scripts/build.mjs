@@ -8,6 +8,7 @@ const origin='https://cjc55tmcsr-beep.github.io';
 const backend='https://jiun-design-guide-renewal.dvngnt4tzv.chatgpt.site';
 const pages=(await readdir(source)).filter(n=>n.endsWith('.html')).map(n=>n.slice(0,-5));
 function pathFor(path){
+  if(path.startsWith('/assets/'))return backend+path;
   if(path==='/')return base;
   const [name]=path.slice(1).split(/[?#]/);
   const route=name.replace(/\.html$/,'');
@@ -17,6 +18,7 @@ function pathFor(path){
 function rewrite(text){
   text=text.replaceAll(backend,origin+base.slice(0,-1));
   text=text.replace(/(["'`])(\/(?!\/)[^"'`\s<>]*)\1/g,(_,quote,path)=>quote+pathFor(path)+quote);
+  text=text.replaceAll(origin+base+'assets/',backend+'/assets/');
   for(const name of pages.filter(n=>n!=='index'))text=text.replaceAll(origin+base+name+'"',origin+base+name+'/"');
   return text;
 }

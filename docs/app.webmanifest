@@ -10,13 +10,13 @@
   "theme_color": "#a73048",
   "icons": [
     {
-      "src": "/jiun-visual-design/assets/app-icon-192.png",
+      "src": "https://jiun-design-guide-renewal.dvngnt4tzv.chatgpt.site/assets/app-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/jiun-visual-design/assets/app-icon-512.png",
+      "src": "https://jiun-design-guide-renewal.dvngnt4tzv.chatgpt.site/assets/app-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
