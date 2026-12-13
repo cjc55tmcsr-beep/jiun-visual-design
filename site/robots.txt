@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://jiun-design-guide-renewal.dvngnt4tzv.chatgpt.site/sitemap.xml

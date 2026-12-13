@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://cjc55tmcsr-beep.github.io/jiun-visual-design/sitemap.xml

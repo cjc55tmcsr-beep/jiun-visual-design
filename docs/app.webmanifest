@@ -1,0 +1,25 @@
+{
+  "id": "/jiun-visual-design/",
+  "name": "小柚 Jiun",
+  "short_name": "小柚 Jiun",
+  "lang": "zh-Hant",
+  "start_url": "/jiun-visual-design/",
+  "scope": "/jiun-visual-design/",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#a73048",
+  "icons": [
+    {
+      "src": "/jiun-visual-design/assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/jiun-visual-design/assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
